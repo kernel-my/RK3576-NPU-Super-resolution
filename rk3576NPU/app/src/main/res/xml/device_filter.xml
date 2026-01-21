@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        这个文件声明了我们 App 感兴趣的 USB 设备类型。
+        你可以只指定类别，也可以指定具体的 Vendor ID 和 Product ID。
+        只指定类别更通用。
+        USB Video Class (UVC) 的 class 是 14。
+    -->
+    <usb-device vendor-id="2989" product-id="12342" />
+    <!-- 如果想匹配所有UVC摄像头，可以使用下面的 class 声明，但指定VID/PID更精确 -->
+    <!-- <usb-device class="14" subclass="1" /> -->
+</resources>
